@@ -22,7 +22,6 @@ body {
         radial-gradient(circle at 88% 24%, rgba(10, 27, 61, 0.65) 0%, transparent 46%),
         radial-gradient(circle at 50% 88%, rgba(255, 207, 51, 0.2) 0%, transparent 50%),
         radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-
         repeating-linear-gradient(-45deg,
             rgba(255, 207, 51, 0.032) 0px,
             rgba(255, 207, 51, 0.032) 2px,
@@ -265,8 +264,8 @@ body {
 }
 
 .espacio-video {
-    width: fit-content;
-    max-width: 100%;
+    width: 100%;
+    max-width: 834px;
     margin: 0 auto;
     background: linear-gradient(145deg, #0f244f 0%, #05070d 50%, #2e2104 100%);
     border: 3px solid var(--blanco-lunar);
@@ -280,10 +279,25 @@ body {
         0 16px 38px rgba(0, 0, 0, 0.95);
 }
 
-.espacio-video iframe,
+.espacio-video iframe {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: 0 auto;
+    border: 2px solid var(--dorado-khonshu);
+    border-radius: 10px !important;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.95);
+}
+
 .espacio-video video {
     display: block;
-    max-width: 100%;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    margin: 0 auto;
+    background-color: #000000;
     border: 2px solid var(--dorado-khonshu);
     border-radius: 10px !important;
     box-shadow: 0 6px 22px rgba(0, 0, 0, 0.95);
@@ -307,9 +321,25 @@ body {
 
 @media (max-width: 560px) {
     .menu-principal {
-        padding: 14px 20px;
+        padding: 14px 16px;
         flex-direction: column;
         gap: 10px;
+    }
+
+    .menu-principal nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .menu-principal nav a {
+        font-size: 0.85rem;
+        padding: 6px 12px;
+    }
+
+    .contenedor-moon {
+        margin: 28px auto;
+        padding: 0 14px;
     }
 
     .texto-bio {
@@ -320,7 +350,24 @@ body {
         font-size: 2.3rem;
     }
 
+    .seccion-comics h2,
+    .seccion-trailer h2 {
+        font-size: 1.45rem;
+        padding: 8px 14px;
+    }
+
     .grilla-6-comics {
         grid-template-columns: 1fr;
+    }
+
+    .espacio-video {
+        padding: 8px;
+        border-radius: 12px;
+        outline-offset: 2px;
+    }
+
+    .espacio-video video,
+    .espacio-video iframe {
+        border-radius: 8px !important;
     }
 }
