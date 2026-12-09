@@ -1,0 +1,190 @@
+body {
+    background: linear-gradient(180deg, #0b132b 0%, #121212 32%, #121212 100%);
+    min-height: 100vh;
+}
+
+main.container .badge.bg-danger {
+    background-color: #d90429 !important;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    letter-spacing: 1.2px;
+    font-size: 0.75rem;
+}
+
+main.container h1.display-5 {
+    letter-spacing: 1px;
+    border-bottom: 2px solid rgba(217, 4, 41, 0.6);
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+main.container h2.h4 {
+    letter-spacing: 0.6px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    padding-bottom: 12px;
+}
+
+main.container .row.g-4 .card {
+    background-color: #161922 !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-top: 3px solid #d90429 !important;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35) !important;
+    transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+
+main.container .row.g-4 .card:hover {
+    transform: translateY(-4px);
+    background-color: #1a1e29 !important;
+    border-color: rgba(217, 4, 41, 0.45) !important;
+}
+
+main.container .row.g-4 .card .fs-1 {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background-color: #0b132b;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 1.75rem !important;
+}
+
+main.container .row.g-4 .card .card-title {
+    letter-spacing: 0.5px;
+    font-size: 1.05rem;
+}
+
+#acordeonAyuda .accordion-item {
+    background-color: #161922 !important;
+    border: 1px solid rgba(255, 255, 255, 0.09) !important;
+    border-radius: 10px !important;
+    margin-bottom: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+#acordeonAyuda .accordion-button {
+    background-color: #161922 !important;
+    color: #f1f3f9 !important;
+    padding: 16px 20px;
+    font-size: 0.94rem;
+    letter-spacing: 0.2px;
+    transition: background-color 0.2s ease;
+}
+
+#acordeonAyuda .accordion-button:hover {
+    background-color: #1c202c !important;
+}
+
+#acordeonAyuda .accordion-button:not(.collapsed) {
+    background-color: #0b132b !important;
+    border-left: 4px solid #d90429;
+    box-shadow: none;
+}
+
+#acordeonAyuda .accordion-button:focus {
+    box-shadow: none;
+    border-color: rgba(217, 4, 41, 0.4);
+}
+
+#acordeonAyuda .accordion-button::after {
+    filter: invert(1) brightness(1.8);
+}
+
+#acordeonAyuda .accordion-body {
+    background-color: #12151d;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    padding: 18px 20px;
+    color: #b8becf !important;
+}
+
+#acordeonAyuda kbd {
+    background-color: #0b132b;
+    border: 1px solid #d90429;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 5px;
+}
+
+main.container .col-lg-6 .card {
+    background-color: #161922 !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45) !important;
+}
+
+main.container .col-lg-6 .card-header {
+    background-color: #0b132b !important;
+    border-bottom: 2px solid #d90429 !important;
+    padding: 16px 24px;
+}
+
+main.container .col-lg-6 .card-header h2 {
+    letter-spacing: 0.6px;
+    font-size: 1.05rem;
+}
+
+#formSoporte .form-label {
+    color: #d0d5e2;
+    letter-spacing: 0.5px;
+    font-size: 0.78rem;
+}
+
+#formSoporte .form-control,
+#formSoporte .form-select {
+    background-color: #0e1118 !important;
+    border: 1px solid #2a3142 !important;
+    color: #f8f9fa !important;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 0.92rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#formSoporte .form-control::placeholder {
+    color: #6c7489;
+}
+
+#formSoporte .form-control:focus,
+#formSoporte .form-select:focus {
+    border-color: #d90429 !important;
+    box-shadow: 0 0 0 0.18rem rgba(217, 4, 41, 0.22) !important;
+    background-color: #11151f !important;
+}
+
+#formSoporte .btn-danger {
+    background-color: #d90429;
+    border: 1px solid #d90429;
+    letter-spacing: 0.4px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+#formSoporte .btn-danger:hover {
+    background-color: #b50322;
+    border-color: #b50322;
+    transform: translateY(-1px);
+}
+
+#formSoporte .btn-outline-light {
+    border-color: rgba(255, 255, 255, 0.25);
+    color: #d0d5e2;
+    transition: all 0.2s ease;
+}
+
+#formSoporte .btn-outline-light:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+#alertaSoporte {
+    background-color: rgba(25, 135, 84, 0.15);
+    border: 1px solid rgba(40, 167, 69, 0.5);
+    color: #a3e4c1;
+    border-radius: 8px;
+    font-size: 0.9rem;
+}

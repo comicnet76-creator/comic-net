@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Cuenta | Comic net</title>
+
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../bootstrap-icons/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/cuenta.css">
+</head>
+
+<body>
+    <header class="menu-principal">
+        <div class="logo fw-bolder">
+            <i class="bi bi-journal-richtext text-danger me-2"></i>Comic net
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html"><i class="bi bi-house-door-fill me-1"></i> Inicio</a></li>
+                <li><a href="index.html#comics"><i class="bi bi-collection-fill me-1"></i> Cómics</a></li>
+                <li><a href="ayuda.html"><i class="bi bi-question-circle-fill me-1"></i> Ayuda</a></li>
+                <li>
+                    <a href="cuenta.html" class="btn-cuenta fw-bold active">
+                        <i class="bi bi-person-circle fs-5"></i>
+                        <span>Mi cuenta</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container py-5">
+
+        <div class="text-center mb-5">
+            <span class="badge badge-comic text-uppercase fw-bold px-3 py-2 mb-3">
+                <i class="bi bi-shield-lock-fill me-1"></i> Acceso Multiversal
+            </span>
+            <h1 class="display-5 fw-bolder text-white text-uppercase titulo-cuenta">Portal del Lector</h1>
+            <p class="lead text-white-50 mx-auto" style="max-width: 650px;">
+                Inicia sesión o registra tu credencial para guardar tus personajes favoritos y personalizar tu
+                experiencia en Comic net.
+            </p>
+        </div>
+
+        <div id="panelPerfilActivo" class="row justify-content-center d-none mb-4">
+            <div class="col-lg-8">
+                <div class="card card-perfil-activo text-light shadow-lg">
+                    <div class="card-body p-4 p-md-5 text-center">
+                        <div class="avatar-lector mx-auto mb-3">
+                            <i class="bi bi-person-bounding-box fs-1 text-white"></i>
+                        </div>
+                        <span id="badgeFaccionPerfil" class="badge badge-comic text-uppercase px-3 py-2 mb-2">
+                            Superhéroes
+                        </span>
+                        <h2 id="nombrePerfilMostrar" class="h3 fw-bolder text-uppercase mb-1">Agente Multiversal</h2>
+                        <p id="correoPerfilMostrar" class="small text-white-50 mb-1">lector@comicnet.pe</p>
+                        <p id="personajePerfilMostrar" class="small text-danger fw-semibold mb-4">Favorito: Moon Knight
+                        </p>
+
+                        <div class="row g-3 mb-4 text-start">
+                            <div class="col-sm-4">
+                                <div class="dato-estadistica p-3 rounded-3 text-center">
+                                    <span class="d-block fs-4 fw-bolder text-danger">18</span>
+                                    <span class="small text-white-50 text-uppercase">Cómics disponibles</span>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div class="dato-estadistica p-3 rounded-3 text-center">
+                                    <span class="d-block fs-4 fw-bolder text-primary">Activo</span>
+                                    <span class="small text-white-50 text-uppercase">Estado de pase</span>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div class="dato-estadistica p-3 rounded-3 text-center">
+                                    <span class="d-block fs-4 fw-bolder text-warning">2026</span>
+                                    <span class="small text-white-50 text-uppercase">Edición Archivo</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="d-flex justify-content-center flex-wrap gap-3">
+                            <a href="index.html#comics" class="btn btn-comic-principal px-4 py-2 fw-bold">
+                                <i class="bi bi-collection-play-fill me-1"></i> Ir al catálogo
+                            </a>
+                            <button type="button" id="btnCerrarSesion" class="btn btn-outline-light rounded-pill px-4">
+                                <i class="bi bi-box-arrow-right me-1"></i> Cerrar sesión
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="contenedorAcceso" class="row g-4 align-items-stretch justify-content-center">
+
+            <div class="col-lg-5">
+                <div class="card card-info-multiverso h-100 text-light shadow-lg">
+                    <div class="card-body p-4 p-md-5 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="icono-destacado mb-4">
+                                <i class="bi bi-stars fs-2 text-danger"></i>
+                            </div>
+                            <h2 class="h3 fw-bolder text-uppercase mb-3">Tu pase al archivo de héroes y villanos</h2>
+                            <p class="small text-white-50 lh-base mb-4">
+                                Únete a la red de lectores de <strong class="text-white">Comic net</strong> y mantén al
+                                día tus fichas favoritas de Marvel, DC e Image Comics.
+                            </p>
+
+                            <ul class="list-unstyled small mb-4">
+                                <li class="d-flex align-items-start gap-3 mb-3">
+                                    <i class="bi bi-bookmark-heart-fill text-danger fs-5"></i>
+                                    <div>
+                                        <strong class="text-white d-block">Colección personalizada</strong>
+                                        <span class="text-white-50">Guarda acceso directo a tus personajes y sagas
+                                            preferidas.</span>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-start gap-3 mb-3">
+                                    <i class="bi bi-film text-primary fs-5"></i>
+                                    <div>
+                                        <strong class="text-white d-block">Tráilers y avances HD</strong>
+                                        <span class="text-white-50">Visualiza todos los adelantos oficiales desde cada
+                                            ficha.</span>
+                                    </div>
+                                </li>
+                                <li class="d-flex align-items-start gap-3">
+                                    <i class="bi bi-shield-shaded text-warning fs-5"></i>
+                                    <div>
+                                        <strong class="text-white d-block">Elige tu facción</strong>
+                                        <span class="text-white-50">Identifícate con Superhéroes, Antihéroes o
+                                            Villanos.</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div
+                            class="pt-3 border-top border-secondary border-opacity-25 d-flex align-items-center justify-content-between gap-2">
+                            <span class="small text-white-50">
+                                <i class="bi bi-question-circle-fill text-danger me-1"></i> ¿Problemas para entrar?
+                            </span>
+                            <a href="ayuda.html" class="btn btn-sm btn-outline-danger rounded-pill px-3 fw-bold">
+                                Ir a Soporte <i class="bi bi-arrow-right ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="card card-formulario-cuenta h-100 text-light shadow-lg">
+                    <div class="card-header border-0 pt-4 px-4 px-md-5 pb-0 bg-transparent">
+                        <ul class="nav nav-pills nav-fill pills-comic" id="pillsCuenta" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active fw-bold text-uppercase" id="tab-login" type="button"
+                                    role="tab" aria-selected="true">
+                                    <i class="bi bi-box-arrow-in-right me-1"></i> Iniciar Sesión
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link fw-bold text-uppercase" id="tab-registro" type="button"
+                                    role="tab" aria-selected="false">
+                                    <i class="bi bi-person-plus-fill me-1"></i> Registrarse
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="card-body p-4 p-md-5">
+                        <div class="tab-content" id="pillsCuentaContent">
+
+                            <div class="tab-pane fade show active" id="panel-login" role="tabpanel">
+                                <form id="formLogin">
+                                    <div class="mb-3">
+                                        <label for="loginCorreo" class="form-label small fw-bold text-uppercase">
+                                            Correo electrónico
+                                        </label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="bi bi-envelope-fill"></i></span>
+                                            <input type="email" class="form-control" id="loginCorreo"
+                                                placeholder="usuario@comicnet.pe" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="loginPassword" class="form-label small fw-bold text-uppercase">
+                                            Contraseña
+                                        </label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="bi bi-lock-fill"></i></span>
+                                            <input type="password" class="form-control" id="loginPassword"
+                                                placeholder="Ingresa tu contraseña" required>
+                                            <button class="btn btn-ver-pass" type="button"
+                                                data-toggle-pass="loginPassword" aria-label="Mostrar contraseña">
+                                                <i class="bi bi-eye-fill"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex justify-content-between align-items-center mb-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="recordarSesion" checked>
+                                            <label class="form-check-label small text-white-50" for="recordarSesion">
+                                                Mantener sesión iniciada
+                                            </label>
+                                        </div>
+                                        <a href="ayuda.html" class="small text-danger text-decoration-none fw-semibold">
+                                            ¿Olvidaste tu clave?
+                                        </a>
+                                    </div>
+
+                                    <button type="submit"
+                                        class="btn btn-comic-principal w-100 py-2 fw-bold text-uppercase">
+                                        <i class="bi bi-lightning-charge-fill me-1"></i> Entrar a Comic net
+                                    </button>
+
+                                    <p class="text-center small text-white-50 mt-3 mb-0">
+                                        ¿Aún no tienes cuenta?
+                                        <a href="#" id="irARegistro" class="text-danger fw-bold text-decoration-none">
+                                            Regístrate aquí
+                                        </a>
+                                    </p>
+                                </form>
+                            </div>
+
+                            <div class="tab-pane fade" id="panel-registro" role="tabpanel">
+                                <form id="formRegistro">
+                                    <div class="mb-3">
+                                        <label for="regAlias" class="form-label small fw-bold text-uppercase">
+                                            Alias de lector
+                                        </label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i
+                                                    class="bi bi-person-badge-fill"></i></span>
+                                            <input type="text" class="form-control" id="regAlias"
+                                                placeholder="Ej. usuario_123" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="regCorreo" class="form-label small fw-bold text-uppercase">
+                                            Correo electrónico
+                                        </label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="bi bi-envelope-fill"></i></span>
+                                            <input type="email" class="form-control" id="regCorreo"
+                                                placeholder="nombre@ejemplo.com" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="row g-3 mb-3">
+                                        <div class="col-sm-6">
+                                            <label for="regFaccion" class="form-label small fw-bold text-uppercase">
+                                                Facción favorita
+                                            </label>
+                                            <div class="input-group">
+                                                <span class="input-group-text"><i class="bi bi-shield-fill"></i></span>
+                                                <select class="form-select" id="regFaccion" required>
+                                                    <option value="Superhéroes">Superhéroes</option>
+                                                    <option value="Antihéroes" selected>Antihéroes</option>
+                                                    <option value="Villanos">Villanos</option>
+                                                </select>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-sm-6">
+                                            <label for="regPersonaje" class="form-label small fw-bold text-uppercase">
+                                                Personaje favorito
+                                            </label>
+                                            <div class="input-group">
+                                                <span class="input-group-text"><i class="bi bi-star-fill"></i></span>
+                                                <select class="form-select" id="regPersonaje" required>
+                                                    <option value="Moon Knight" selected>Moon Knight</option>
+                                                    <option value="Nightwing">Nightwing</option>
+                                                    <option value="Spawn">Spawn</option>
+                                                    <option value="Venom">Venom</option>
+                                                    <option value="Vigilante">Vigilante</option>
+                                                    <option value="Spider-Man">Spider-Man</option>
+                                                    <option value="Batman">Batman</option>
+                                                    <option value="Invincible">Invincible</option>
+                                                    <option value="Iron Man">Iron Man</option>
+                                                    <option value="Superman">Superman</option>
+                                                    <option value="Wolverine">Wolverine</option>
+                                                    <option value="Thor">Thor</option>
+                                                    <option value="Deadpool">Deadpool</option>
+                                                    <option value="Red Hood">Red Hood</option>
+                                                    <option value="Ghost Rider">Ghost Rider</option>
+                                                    <option value="Constantine">Constantine</option>
+                                                    <option value="Joker">Joker</option>
+                                                    <option value="Carnage">Carnage</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="mb-4">
+                                        <label for="regPassword" class="form-label small fw-bold text-uppercase">
+                                            Crear contraseña
+                                        </label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="bi bi-key-fill"></i></span>
+                                            <input type="password" class="form-control" id="regPassword"
+                                                placeholder="Mínimo 6 caracteres" minlength="6" required>
+                                            <button class="btn btn-ver-pass" type="button"
+                                                data-toggle-pass="regPassword" aria-label="Mostrar contraseña">
+                                                <i class="bi bi-eye-fill"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <button type="submit"
+                                        class="btn btn-comic-principal w-100 py-2 fw-bold text-uppercase">
+                                        <i class="bi bi-person-check-fill me-1"></i> Crear mi cuenta
+                                    </button>
+
+                                    <p class="text-center small text-white-50 mt-3 mb-0">
+                                        ¿Ya tienes cuenta?
+                                        <a href="#" id="irALogin" class="text-danger fw-bold text-decoration-none">
+                                            Inicia sesión
+                                        </a>
+                                    </p>
+                                </form>
+                            </div>
+
+                        </div>
+
+                        <div class="text-center mt-4 pt-3 border-top border-secondary border-opacity-25">
+                            <a href="index.html" class="btn btn-outline-light btn-sm rounded-pill px-4">
+                                <i class="bi bi-arrow-left me-1"></i> Volver al catálogo principal
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="footer-contenido">
+
+            <div class="footer-columna">
+                <h3 class="fs-5 fw-bold text-uppercase">
+                    <i class="bi bi-journal-richtext text-danger me-2"></i>Comic net
+                </h3>
+                <p class="small text-white-50 lh-base mb-2">Archivo digital dedicado a recopilar las mejores sagas,
+                    biografías, líneas temporales y avances audiovisuales de superhéroes, antihéroes y villanos del
+                    multiverso editorial.</p>
+                <p class="small text-white-50 lh-base mb-0">Todo el material catalogado en esta plataforma tiene fines
+                    informativos y de difusión cultural para lectores y fanáticos del noveno arte.</p>
+            </div>
+
+            <div class="footer-columna">
+                <h3 class="fs-5 fw-bold text-uppercase">
+                    <i class="bi bi-compass-fill text-danger me-2"></i>Explorar universo
+                </h3>
+                <ul class="small lh-lg">
+                    <li><a href="index.html#comics"><i class="bi bi-shield-shaded me-1"></i> Catálogo de Superhéroes</a>
+                    </li>
+                    <li><a href="index.html#comics"><i class="bi bi-fire me-1"></i> Archivo de Antihéroes</a></li>
+                    <li><a href="index.html#comics"><i class="bi bi-lightning-charge-fill me-1"></i> Registro de
+                            Villanos</a></li>
+                    <li><a href="cuenta.html"><i class="bi bi-person-badge-fill me-1"></i> Acceso a Mi cuenta</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-columna">
+                <h3 class="fs-5 fw-bold text-uppercase">
+                    <i class="bi bi-headset text-danger me-2"></i>Contacto y soporte
+                </h3>
+                <p class="small text-white-50 lh-base mb-2">¿Tienes problemas para visualizar los tráilers, reportar un
+                    enlace caído en alguna ficha de personaje o sugerir un nuevo cómic para el catálogo?</p>
+                <p class="small text-light fw-semibold mb-3"><i class="bi bi-envelope-fill text-danger me-1"></i>
+                    soporte@comicnet.pe</p>
+                <a href="ayuda.html" class="btn-ayuda fw-bold">
+                    <i class="bi bi-question-circle-fill"></i> Obtener ayuda
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-legal">
+            <p class="small text-white-50 fst-italic mb-0">Comic net © 2026 — Todos los derechos reservados. Los
+                personajes, logotipos, portadas y material audiovisual pertenecen a sus respectivas editoriales y
+                autores originales (Marvel Comics, DC Comics, Image Comics). Prohibida su reproducción comercial sin
+                autorización expresa. Este portal opera bajo estándares de archivo documental y consulta libre dentro de
+                la red
+                multiversal.</p>
+        </div>
+    </footer>
+
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../jss/cuenta.js"></script>
+</body>
+
+</html>

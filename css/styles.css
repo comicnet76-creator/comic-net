@@ -1,0 +1,721 @@
+:root {
+    --color-fondo: #06070a;
+    --color-superficie: #0d111a;
+    --color-menu: #080a10;
+    --color-rojo: #d90429;
+    --color-lunar: #f8fafc;
+    --color-blanco: #ffffff;
+    --color-texto: #94a3b8;
+    --color-batman: #64748b;
+    --color-nightwing: #0066ff;
+    --color-invencible: #ffd700;
+    --color-ironman: #d4af37;
+    --color-superman: #0077ff;
+    --color-wolverine: #f5c518;
+    --color-thor: #38bdf8;
+    --color-deadpool: #e62429;
+    --color-spawn: #39ff14;
+    --color-redhood: #dc2626;
+    --color-ghostrider: #ff6b00;
+    --color-vigilante: #00d4ff;
+    --color-constantine: #f59e0b;
+    --color-venom: #a855f7;
+    --color-joker: #22c55e;
+    --color-carnage: #ff1e27;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+.menu-principal {
+    background: linear-gradient(180deg, #0e121d 0%, #07090f 100%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    border-bottom: 3px solid var(--color-rojo);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.85);
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 900;
+    color: var(--color-lunar);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 17px;
+    transition: color 0.25s ease;
+}
+
+nav a:hover {
+    color: var(--color-rojo);
+}
+
+.btn-cuenta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 18px;
+    background-color: rgba(217, 4, 41, 0.14);
+    color: var(--color-lunar);
+    border: 2px solid var(--color-rojo);
+    border-radius: 999px;
+    font-size: 15px;
+    box-shadow: 3px 3px 0px #000000;
+    transition: background-color 0.25s, box-shadow 0.25s, transform 0.2s;
+}
+
+.btn-cuenta:hover {
+    background-color: var(--color-rojo);
+    color: var(--color-blanco);
+    box-shadow: 4px 4px 0px var(--color-lunar);
+    transform: translate(-2px, -2px);
+}
+
+.slider-container {
+    width: 100%;
+    height: 520px;
+    position: relative;
+    overflow: hidden;
+    background-color: #050609;
+    background-image:
+        radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+        radial-gradient(circle at 50% 42%, rgba(248, 250, 252, 0.11) 0%, transparent 34%),
+        radial-gradient(circle at 22% 50%, rgba(0, 102, 255, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 78% 50%, rgba(217, 4, 41, 0.18) 0%, transparent 45%);
+    background-size: 16px 16px, 100% 100%, 100% 100%, 100% 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 3px solid #1b2234;
+}
+
+.slider-pista {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slide {
+    width: 268px;
+    height: 392px;
+    object-fit: cover;
+    object-position: center top;
+    position: absolute;
+    border-radius: 6px;
+    border: 2px solid #262f45;
+    opacity: 0;
+    pointer-events: none;
+    transform: scale(0.75);
+    transition: transform 0.45s ease, opacity 0.45s ease, filter 0.45s ease, border-color 0.45s ease, box-shadow 0.45s ease;
+    z-index: 1;
+    box-shadow: 6px 6px 0px #000000;
+}
+
+.slide.activa {
+    opacity: 1;
+    transform: translateX(0) scale(1.08);
+    z-index: 3;
+    border: 2px solid var(--color-lunar);
+    box-shadow: 8px 8px 0px var(--color-rojo), 0 0 32px rgba(217, 4, 41, 0.35);
+    pointer-events: auto;
+}
+
+.slide.prev {
+    opacity: 0.72;
+    transform: translateX(-325px) scale(0.84);
+    z-index: 2;
+    filter: brightness(0.55) contrast(1.08);
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+.slide.next {
+    opacity: 0.72;
+    transform: translateX(325px) scale(0.84);
+    z-index: 2;
+    filter: brightness(0.55) contrast(1.08);
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+.slide.prev:hover,
+.slide.next:hover {
+    opacity: 0.95;
+    filter: brightness(0.9);
+    border-color: var(--color-lunar);
+}
+
+.flecha-banner {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    background-color: rgba(13, 17, 26, 0.92);
+    color: var(--color-lunar);
+    border: 2px solid var(--color-lunar);
+    box-shadow: 4px 4px 0px var(--color-rojo);
+    font-size: 1.35rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.25s, transform 0.2s, box-shadow 0.25s, border-color 0.25s;
+}
+
+.flecha-banner:hover {
+    background-color: var(--color-rojo);
+    border-color: var(--color-lunar);
+    transform: translateY(-50%) scale(1.06);
+    box-shadow: 5px 5px 0px var(--color-lunar);
+}
+
+.flecha-izq {
+    left: 32px;
+}
+
+.flecha-der {
+    right: 32px;
+}
+
+.texto-banner {
+    position: absolute;
+    bottom: 18px;
+    z-index: 4;
+    text-align: center;
+    background-color: rgba(8, 10, 16, 0.92);
+    padding: 13px 32px;
+    border-radius: 6px;
+    border: 2px solid var(--color-lunar);
+    box-shadow: 6px 6px 0px var(--color-rojo);
+    backdrop-filter: blur(6px);
+}
+
+.texto-banner h1 {
+    color: var(--color-lunar);
+    font-size: 1.75rem;
+    margin-bottom: 4px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.seccion-personajes {
+    padding: 55px 0 80px;
+    position: relative;
+    background-color: #101624;
+    background-image:
+        radial-gradient(rgba(248, 250, 252, 0.075) 1.2px, transparent 1.2px),
+        repeating-linear-gradient(-45deg,
+            rgba(255, 255, 255, 0.018) 0px,
+            rgba(255, 255, 255, 0.018) 2px,
+            transparent 2px,
+            transparent 16px),
+        radial-gradient(ellipse at 50% 0%, rgba(248, 250, 252, 0.12) 0%, rgba(0, 102, 255, 0.1) 32%, transparent 65%),
+        radial-gradient(circle at 10% 45%, rgba(0, 212, 255, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 90% 60%, rgba(217, 4, 41, 0.15) 0%, rgba(168, 85, 247, 0.1) 35%, transparent 58%),
+        linear-gradient(180deg, #12192b 0%, #0c101c 55%, #090c14 100%);
+    background-size: 18px 18px, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%;
+}
+
+.titulo-seccion {
+    text-align: center;
+    color: var(--color-lunar);
+    font-size: 2.5rem;
+    margin: 0 0 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 3px 3px 0px #000000;
+}
+
+.titulo-seccion::after {
+    content: "";
+    display: block;
+    width: 110px;
+    height: 4px;
+    margin: 12px auto 0;
+    background: linear-gradient(90deg, var(--color-rojo) 0%, var(--color-lunar) 100%);
+    border-radius: 2px;
+}
+
+.barra-categorias {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: fit-content;
+    max-width: 92%;
+    margin: 0 auto 44px;
+    padding: 8px;
+    background-color: #0d111a;
+    border: 2px solid #252e42;
+    border-radius: 999px;
+    box-shadow: 5px 5px 0px #020305;
+}
+
+.tab-categoria {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 22px;
+    background: transparent;
+    color: #94a3b8;
+    border: none;
+    border-radius: 999px;
+    font-size: 0.92rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.tab-categoria:hover {
+    color: var(--color-lunar);
+    background-color: rgba(248, 250, 252, 0.08);
+}
+
+.badge-total {
+    font-size: 0.78rem;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: inherit;
+}
+
+.tab-categoria[data-filtro="todos"].activa {
+    background-color: var(--color-rojo);
+    color: var(--color-blanco);
+    box-shadow: 0 0 16px rgba(217, 4, 41, 0.5);
+}
+
+.tab-categoria[data-filtro="superheroes"].activa {
+    background-color: var(--color-nightwing);
+    color: var(--color-blanco);
+    box-shadow: 0 0 16px rgba(0, 102, 255, 0.5);
+}
+
+.tab-categoria[data-filtro="antiheroes"].activa {
+    background-color: #b91c1c;
+    color: var(--color-blanco);
+    box-shadow: 0 0 16px rgba(185, 28, 28, 0.55);
+}
+
+.tab-categoria[data-filtro="villanos"].activa {
+    background-color: #7e22ce;
+    color: var(--color-blanco);
+    box-shadow: 0 0 16px rgba(126, 34, 206, 0.55);
+}
+
+.tab-categoria.activa .badge-total {
+    background-color: rgba(0, 0, 0, 0.35);
+}
+
+.grilla-personajes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 26px;
+    padding: 0 50px;
+    max-width: 1220px;
+    margin: 0 auto;
+}
+
+.tarjeta {
+    flex: 0 1 205px;
+    max-width: 222px;
+    width: 100%;
+    background: linear-gradient(180deg, #131824 0%, #0b0e16 100%);
+    border-radius: 6px;
+    text-decoration: none;
+    color: inherit;
+    text-align: center;
+    overflow: hidden;
+    border: 2px solid #222a3d;
+    border-top-width: 4px;
+    box-shadow: 5px 5px 0px #020305;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta.oculta {
+    display: none !important;
+}
+
+@keyframes aparecerTarjeta {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.tarjeta.animar-entrada {
+    animation: aparecerTarjeta 0.35s ease forwards;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    background-color: #161c2b;
+    border-bottom: 2px solid #1e2638;
+    transition: transform 0.35s ease;
+}
+
+.tarjeta:hover img {
+    transform: scale(1.04);
+}
+
+.tarjeta h2 {
+    margin: 15px 0 8px;
+    color: var(--color-lunar);
+    font-size: 1.18rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.tarjeta p {
+    margin: 0 14px 18px;
+    color: #94a3b8;
+    font-size: 0.88rem;
+    line-height: 1.42;
+}
+
+.tarjeta:hover {
+    transform: translate(-3px, -7px);
+}
+
+.especial-spidey {
+    border-top-color: var(--color-rojo);
+}
+
+.especial-spidey:hover {
+    border-color: var(--color-rojo);
+    box-shadow: 7px 7px 0px var(--color-rojo), 0 10px 25px rgba(217, 4, 41, 0.3);
+}
+
+.especial-mk {
+    border-top-color: var(--color-lunar);
+}
+
+.especial-mk:hover {
+    border-color: var(--color-lunar);
+    box-shadow: 7px 7px 0px var(--color-lunar), 0 10px 25px rgba(248, 250, 252, 0.25);
+}
+
+.especial-batman {
+    border-top-color: var(--color-batman);
+}
+
+.especial-batman:hover {
+    border-color: var(--color-batman);
+    box-shadow: 7px 7px 0px var(--color-batman), 0 10px 25px rgba(100, 116, 139, 0.3);
+}
+
+.especial-nightwing {
+    border-top-color: var(--color-nightwing);
+}
+
+.especial-nightwing:hover {
+    border-color: var(--color-nightwing);
+    box-shadow: 7px 7px 0px var(--color-nightwing), 0 10px 25px rgba(0, 102, 255, 0.35);
+}
+
+.especial-invencible {
+    border-top-color: var(--color-invencible);
+}
+
+.especial-invencible:hover {
+    border-color: var(--color-invencible);
+    box-shadow: 7px 7px 0px var(--color-invencible), 0 10px 25px rgba(255, 215, 0, 0.3);
+}
+
+.especial-ironman {
+    border-top-color: var(--color-ironman);
+}
+
+.especial-ironman:hover {
+    border-color: var(--color-ironman);
+    box-shadow: 7px 7px 0px var(--color-ironman), 0 10px 25px rgba(212, 175, 55, 0.3);
+}
+
+.especial-superman {
+    border-top-color: var(--color-superman);
+}
+
+.especial-superman:hover {
+    border-color: var(--color-superman);
+    box-shadow: 7px 7px 0px var(--color-superman), 0 10px 25px rgba(0, 119, 255, 0.3);
+}
+
+.especial-wolverine {
+    border-top-color: var(--color-wolverine);
+}
+
+.especial-wolverine:hover {
+    border-color: var(--color-wolverine);
+    box-shadow: 7px 7px 0px var(--color-wolverine), 0 10px 25px rgba(245, 197, 24, 0.3);
+}
+
+.especial-thor {
+    border-top-color: var(--color-thor);
+}
+
+.especial-thor:hover {
+    border-color: var(--color-thor);
+    box-shadow: 7px 7px 0px var(--color-thor), 0 10px 25px rgba(56, 189, 248, 0.3);
+}
+
+.especial-deadpool {
+    border-top-color: var(--color-deadpool);
+}
+
+.especial-deadpool:hover {
+    border-color: var(--color-deadpool);
+    box-shadow: 7px 7px 0px var(--color-deadpool), 0 10px 25px rgba(230, 36, 41, 0.3);
+}
+
+.especial-spawn {
+    border-top-color: var(--color-spawn);
+}
+
+.especial-spawn:hover {
+    border-color: var(--color-spawn);
+    box-shadow: 7px 7px 0px var(--color-spawn), 0 10px 25px rgba(57, 255, 20, 0.28);
+}
+
+.especial-redhood {
+    border-top-color: var(--color-redhood);
+}
+
+.especial-redhood:hover {
+    border-color: var(--color-redhood);
+    box-shadow: 7px 7px 0px var(--color-redhood), 0 10px 25px rgba(220, 38, 38, 0.35);
+}
+
+.especial-ghostrider {
+    border-top-color: var(--color-ghostrider);
+}
+
+.especial-ghostrider:hover {
+    border-color: var(--color-ghostrider);
+    box-shadow: 7px 7px 0px var(--color-ghostrider), 0 10px 25px rgba(255, 107, 0, 0.35);
+}
+
+.especial-vigilante {
+    border-top-color: var(--color-vigilante);
+}
+
+.especial-vigilante:hover {
+    border-color: var(--color-vigilante);
+    box-shadow: 7px 7px 0px var(--color-vigilante), 0 10px 25px rgba(0, 212, 255, 0.35);
+}
+
+.especial-constantine {
+    border-top-color: var(--color-constantine);
+}
+
+.especial-constantine:hover {
+    border-color: var(--color-constantine);
+    box-shadow: 7px 7px 0px var(--color-constantine), 0 10px 25px rgba(245, 158, 11, 0.35);
+}
+
+.especial-venom {
+    border-top-color: var(--color-venom);
+}
+
+.especial-venom:hover {
+    border-color: var(--color-venom);
+    box-shadow: 7px 7px 0px var(--color-venom), 0 10px 25px rgba(168, 85, 247, 0.35);
+}
+
+.especial-joker {
+    border-top-color: var(--color-joker);
+}
+
+.especial-joker:hover {
+    border-color: var(--color-joker);
+    box-shadow: 7px 7px 0px var(--color-joker), 0 10px 25px rgba(34, 197, 94, 0.35);
+}
+
+.especial-carnage {
+    border-top-color: var(--color-carnage);
+}
+
+.especial-carnage:hover {
+    border-color: var(--color-carnage);
+    box-shadow: 7px 7px 0px var(--color-carnage), 0 10px 25px rgba(255, 30, 39, 0.38);
+}
+
+.pie-pagina {
+    margin-top: 0;
+    background: linear-gradient(180deg, #090c14 0%, #050609 100%);
+    border-top: 4px solid var(--color-rojo);
+    color: var(--color-texto);
+    padding: 45px 50px 25px;
+}
+
+.footer-contenido {
+    max-width: 1200px;
+    margin: 0 auto 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 32px;
+}
+
+.footer-columna h3 {
+    color: var(--color-lunar);
+    font-size: 1.15rem;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    border-left: 3px solid var(--color-rojo);
+    padding-left: 10px;
+}
+
+.footer-columna p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.footer-columna ul {
+    list-style: none;
+}
+
+.footer-columna ul li {
+    margin-bottom: 8px;
+}
+
+.footer-columna ul a {
+    color: var(--color-texto);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+.footer-columna ul a:hover {
+    color: var(--color-rojo);
+}
+
+.btn-ayuda {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 10px 22px;
+    background-color: var(--color-rojo);
+    color: var(--color-blanco);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    border-radius: 999px;
+    box-shadow: 3px 3px 0px #000000;
+    transition: background-color 0.25s, transform 0.2s, box-shadow 0.25s;
+}
+
+.btn-ayuda:hover {
+    background-color: #b00321;
+    box-shadow: 4px 4px 0px var(--color-lunar);
+    transform: translate(-2px, -2px);
+}
+
+.footer-legal {
+    max-width: 1200px;
+    margin: 0 auto;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 18px;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #64748b;
+    line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+    .slide.prev {
+        transform: translateX(-220px) scale(0.78);
+    }
+
+    .slide.next {
+        transform: translateX(220px) scale(0.78);
+    }
+}
+
+@media (max-width: 560px) {
+    .slider-container {
+        height: 440px;
+    }
+
+    .slide {
+        width: 220px;
+        height: 320px;
+    }
+
+    .slide.prev,
+    .slide.next {
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    .flecha-izq {
+        left: 12px;
+    }
+
+    .flecha-der {
+        right: 12px;
+    }
+
+    .texto-banner {
+        padding: 10px 18px;
+        width: 90%;
+    }
+
+    .texto-banner h1 {
+        font-size: 1.3rem;
+    }
+
+    .grilla-personajes {
+        padding: 0 20px;
+    }
+
+    .tarjeta {
+        flex: 1 1 100%;
+        max-width: 300px;
+    }
+}

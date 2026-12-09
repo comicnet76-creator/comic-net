@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro de Ayuda | Comic net</title>
+
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../bootstrap-icons/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/ayuda.css">
+</head>
+
+<body>
+
+    <header class="menu-principal">
+        <div class="logo fw-bolder">
+            <i class="bi bi-journal-richtext text-danger me-2"></i>Comic net
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html"><i class="bi bi-house-door-fill me-1"></i> Inicio</a></li>
+                <li><a href="index.html#comics"><i class="bi bi-collection-fill me-1"></i> Cómics</a></li>
+                <li><a href="ayuda.html" class="text-danger fw-bold"><i class="bi bi-question-circle-fill me-1"></i>
+                        Ayuda</a></li>
+                <li>
+                    <a href="cuenta.html" class="btn-cuenta fw-bold">
+                        <i class="bi bi-person-circle fs-5"></i>
+                        <span>Mi cuenta</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container py-5">
+
+        <div class="text-center mb-5">
+            <span class="badge bg-danger text-uppercase fw-bold px-3 py-2 mb-3">
+                <i class="bi bi-life-preserver me-1"></i> Soporte Técnico y Comunidad
+            </span>
+            <h1 class="display-5 fw-bolder text-white text-uppercase">Centro de Ayuda</h1>
+            <p class="lead text-white-50 mx-auto" style="max-width: 680px;">
+                Resuelve dudas sobre el catálogo, reporta fallos en los tráilers o envíanos sugerencias para agregar
+                nuevos personajes al archivo multiversal.
+            </p>
+        </div>
+
+        <div class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card h-100 bg-dark text-light border-secondary shadow">
+                    <div class="card-body p-4 text-center">
+                        <div class="fs-1 text-danger mb-3">
+                            <i class="bi bi-film"></i>
+                        </div>
+                        <h5 class="card-title fw-bold text-uppercase">Tráilers y Multimedia</h5>
+                        <p class="card-text small text-white-50">
+                            ¿Algún avance audiovisual no carga o se queda sin sonido en la ficha del personaje? Revisa
+                            nuestras recomendaciones de navegador.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 bg-dark text-light border-secondary shadow">
+                    <div class="card-body p-4 text-center">
+                        <div class="fs-1 text-primary mb-3">
+                            <i class="bi bi-person-lines-fill"></i>
+                        </div>
+                        <h5 class="card-title fw-bold text-uppercase">Cuenta y Guardados</h5>
+                        <p class="card-text small text-white-50">
+                            Gestiona tu acceso de lector, recupera tu contraseña o consulta cómo guardar tus cómics
+                            favoritos dentro de la plataforma.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 bg-dark text-light border-secondary shadow">
+                    <div class="card-body p-4 text-center">
+                        <div class="fs-1 text-warning mb-3">
+                            <i class="bi bi-plus-circle-fill"></i>
+                        </div>
+                        <h5 class="card-title fw-bold text-uppercase">Solicitar Personajes</h5>
+                        <p class="card-text small text-white-50">
+                            ¿Falta algún superhéroe, antihéroe o villano en el catálogo? Envíanos tu propuesta desde el
+                            formulario inferior.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-5 align-items-start">
+
+            <div class="col-lg-6">
+                <h2 class="h4 fw-bold text-white text-uppercase mb-4">
+                    <i class="bi bi-patch-question-fill text-danger me-2"></i>Preguntas Frecuentes
+                </h2>
+
+                <div class="accordion" id="acordeonAyuda">
+
+                    <div class="accordion-item bg-dark text-light border-secondary">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button bg-dark text-white fw-bold" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#pregunta1" aria-expanded="true">
+                                <i class="bi bi-funnel-fill text-danger me-2"></i>
+                                ¿Cómo filtro entre Superhéroes, Antihéroes y Villanos?
+                            </button>
+                        </h2>
+                        <div id="pregunta1" class="accordion-collapse collapse show" data-bs-parent="#acordeonAyuda">
+                            <div class="accordion-body small text-white-50 lh-base">
+                                En la página principal (<strong class="text-white">Inicio</strong>), justo debajo del
+                                título <em>Cómics</em>, encontrarás la barra selectora con las pestañas
+                                <strong class="text-white">Todos</strong>, <strong
+                                    class="text-white">Superhéroes</strong>,
+                                <strong class="text-white">Antihéroes</strong> y <strong
+                                    class="text-white">Villanos</strong>.
+                                Al hacer clic en cualquiera, el catálogo se filtra al instante.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item bg-dark text-light border-secondary">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed bg-dark text-white fw-bold" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#pregunta2" aria-expanded="false">
+                                <i class="bi bi-play-btn-fill text-danger me-2"></i>
+                                ¿Qué hago si el tráiler de un personaje no se reproduce?
+                            </button>
+                        </h2>
+                        <div id="pregunta2" class="accordion-collapse collapse" data-bs-parent="#acordeonAyuda">
+                            <div class="accordion-body small text-white-50 lh-base">
+                                Verifica que tu navegador tenga habilitada la reproducción multimedia HTML5 y recarga la
+                                ficha con <kbd>Ctrl + F5</kbd>. Si el problema continúa, repórtanos el nombre del
+                                personaje en el formulario de la derecha para revisar el archivo de video.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item bg-dark text-light border-secondary">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed bg-dark text-white fw-bold" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#pregunta3" aria-expanded="false">
+                                <i class="bi bi-book-half text-danger me-2"></i>
+                                ¿Los cómics mostrados se pueden descargar?
+                            </button>
+                        </h2>
+                        <div id="pregunta3" class="accordion-collapse collapse" data-bs-parent="#acordeonAyuda">
+                            <div class="accordion-body small text-white-50 lh-base">
+                                <strong class="text-white">Comic net</strong> es un archivo informativo y documental.
+                                Cada ficha presenta la biografía del personaje, sus sagas más importantes y su tráiler
+                                oficial sin distribuir copias con derechos de autor.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item bg-dark text-light border-secondary">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed bg-dark text-white fw-bold" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#pregunta4" aria-expanded="false">
+                                <i class="bi bi-person-check-fill text-danger me-2"></i>
+                                ¿Es obligatorio crear una cuenta para explorar el catálogo?
+                            </button>
+                        </h2>
+                        <div id="pregunta4" class="accordion-collapse collapse" data-bs-parent="#acordeonAyuda">
+                            <div class="accordion-body small text-white-50 lh-base">
+                                No. Todo el catálogo de personajes, sinopsis y avances es de acceso libre. La sección
+                                <a href="cuenta.html" class="text-danger text-decoration-none fw-bold">Mi cuenta</a>
+                                está pensada para personalizar tu perfil de lector.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="card bg-dark text-light border-secondary shadow">
+                    <div class="card-header border-secondary py-3" style="background-color: #0b132b;">
+                        <h2 class="h5 fw-bold text-uppercase mb-0">
+                            <i class="bi bi-envelope-paper-fill text-danger me-2"></i>Enviar Consulta o Reporte
+                        </h2>
+                    </div>
+                    <div class="card-body p-4">
+
+                        <div id="alertaSoporte" class="alert alert-success d-none align-items-center" role="alert">
+                            <i class="bi bi-check-circle-fill fs-5 me-2"></i>
+                            <div>
+                                <strong>¡Ticket enviado!</strong> Hemos recibido tu mensaje y te responderemos pronto.
+                            </div>
+                        </div>
+
+                        <form id="formSoporte">
+                            <div class="mb-3">
+                                <label for="nombreUsuario" class="form-label small fw-bold text-uppercase">Tu nombre o
+                                    alias</label>
+                                <input type="text" class="form-control bg-black text-light border-secondary"
+                                    id="nombreUsuario" placeholder="Ej. Peter Parker" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="correoUsuario" class="form-label small fw-bold text-uppercase">Correo
+                                    electrónico</label>
+                                <input type="email" class="form-control bg-black text-light border-secondary"
+                                    id="correoUsuario" placeholder="nombre@ejemplo.com" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="motivoAyuda" class="form-label small fw-bold text-uppercase">Motivo de
+                                    contacto</label>
+                                <select class="form-select bg-black text-light border-secondary" id="motivoAyuda"
+                                    required>
+                                    <option value="" selected disabled>Selecciona una opción...</option>
+                                    <option value="trailer">Problema con un tráiler o imagen</option>
+                                    <option value="sugerencia">Sugerir un nuevo personaje</option>
+                                    <option value="cuenta">Ayuda con Mi cuenta</option>
+                                    <option value="otro">Otra consulta general</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="mensajeUsuario" class="form-label small fw-bold text-uppercase">Detalle del
+                                    mensaje</label>
+                                <textarea class="form-control bg-black text-light border-secondary" id="mensajeUsuario"
+                                    rows="4" placeholder="Cuéntanos qué ocurrió o qué cómic te gustaría ver..."
+                                    required></textarea>
+                            </div>
+
+                            <div class="d-flex justify-content-between align-items-center gap-2">
+                                <a href="index.html" class="btn btn-outline-light rounded-pill px-4">
+                                    <i class="bi bi-arrow-left me-1"></i> Volver al inicio
+                                </a>
+                                <button type="submit" class="btn btn-danger rounded-pill px-4 fw-bold">
+                                    <i class="bi bi-send-fill me-1"></i> Enviar mensaje
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="footer-contenido">
+
+            <div class="footer-columna">
+                <h3 class="fs-5 fw-bold text-uppercase">
+                    <i class="bi bi-journal-richtext text-danger me-2"></i>Comic net
+                </h3>
+                <p class="small text-white-50 lh-base mb-2">Archivo digital dedicado a recopilar las mejores sagas,
+                    biografías, líneas temporales y avances audiovisuales de superhéroes, antihéroes y villanos del
+                    multiverso editorial.</p>
+                <p class="small text-white-50 lh-base mb-0">Todo el material catalogado en esta plataforma tiene fines
+                    informativos y de difusión cultural para lectores y fanáticos del noveno arte.</p>
+            </div>
+
+            <div class="footer-columna">
+                <h3 class="fs-5 fw-bold text-uppercase">
+                    <i class="bi bi-compass-fill text-danger me-2"></i>Explorar universo
+                </h3>
+                <ul class="small lh-lg">
+                    <li><a href="index.html#comics"><i class="bi bi-shield-shaded me-1"></i> Catálogo de Superhéroes</a>
+                    </li>
+                    <li><a href="index.html#comics"><i class="bi bi-fire me-1"></i> Archivo de Antihéroes</a></li>
+                    <li><a href="index.html#comics"><i class="bi bi-lightning-charge-fill me-1"></i> Registro de
+                            Villanos</a></li>
+                    <li><a href="cuenta.html"><i class="bi bi-person-badge-fill me-1"></i> Acceso a Mi cuenta</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-columna">
+                <h3 class="fs-5 fw-bold text-uppercase">
+                    <i class="bi bi-headset text-danger me-2"></i>Contacto y soporte
+                </h3>
+                <p class="small text-white-50 lh-base mb-2">¿Tienes problemas para visualizar los tráilers, reportar un
+                    enlace caído en alguna ficha de personaje o sugerir un nuevo cómic para el catálogo?</p>
+                <p class="small text-light fw-semibold mb-3"><i class="bi bi-envelope-fill text-danger me-1"></i>
+                    soporte@comicnet.pe</p>
+                <a href="index.html" class="btn-ayuda fw-bold">
+                    <i class="bi bi-house-door-fill"></i> Volver al inicio
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-legal">
+            <p class="small text-white-50 fst-italic mb-0">Comic net © 2026 — Todos los derechos reservados. Los
+                personajes, logotipos, portadas y material audiovisual pertenecen a sus respectivas editoriales y
+                autores originales (Marvel Comics, DC Comics, Image Comics). Prohibida su reproducción comercial sin
+                autorización expresa. Este portal opera bajo estándares de archivo documental y consulta libre dentro de
+                la red
+                multiversal.</p>
+        </div>
+    </footer>
+
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById('formSoporte').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const alerta = document.getElementById('alertaSoporte');
+            alerta.classList.remove('d-none');
+            alerta.classList.add('d-flex');
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>

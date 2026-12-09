@@ -1,0 +1,318 @@
+:root {
+    --amarillo-batman: #ffe500;
+    --dorado-batisenal: #ffbe0b;
+    --ambar-oscuro: #7a5c00;
+    --azul-gotham: #0d1b36;
+    --acero-batarang: #cbd5e1;
+    --negro-batman: #040508;
+    --blanco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--negro-batman);
+    background-image:
+        radial-gradient(circle at 12% 16%, rgba(255, 229, 0, 0.24) 0%, transparent 42%),
+        radial-gradient(circle at 88% 24%, rgba(13, 27, 54, 0.65) 0%, transparent 46%),
+        radial-gradient(circle at 50% 88%, rgba(255, 190, 11, 0.16) 0%, transparent 50%),
+        radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+
+        repeating-linear-gradient(-45deg,
+            rgba(255, 229, 0, 0.03) 0px,
+            rgba(255, 229, 0, 0.03) 2px,
+            transparent 2px,
+            transparent 28px);
+    background-size: 100% 100%, 100% 100%, 100% 100%, 18px 18px, 100% 100%;
+    color: var(--blanco);
+    min-height: 100vh;
+}
+
+.menu-principal {
+    background: linear-gradient(90deg, #030407 0%, #141b29 50%, #030407 100%);
+    border-bottom: 3px solid var(--amarillo-batman);
+    box-shadow:
+        0 4px 26px rgba(255, 229, 0, 0.35),
+        inset 0 -1px 0 rgba(203, 213, 225, 0.35);
+    padding: 16px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.menu-principal .logo {
+    font-size: 1.7rem;
+    font-weight: 900;
+    color: var(--blanco);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow:
+        0 0 14px rgba(255, 229, 0, 0.85),
+        2px 2px 0px #000000;
+}
+
+.menu-principal nav ul {
+    list-style: none;
+    display: flex;
+    gap: 22px;
+}
+
+.menu-principal nav a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 0.98rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    padding: 8px 18px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(255, 255, 255, 0.04);
+    transition: all 0.25s ease;
+}
+
+.menu-principal nav a:hover {
+    background: linear-gradient(135deg, var(--amarillo-batman) 0%, var(--dorado-batisenal) 100%);
+    color: #040508;
+    border-color: var(--blanco);
+    transform: translateY(-2px);
+    box-shadow: 0 0 18px rgba(255, 229, 0, 0.85);
+}
+
+.contenedor-batman {
+    max-width: 1180px;
+    margin: 45px auto;
+    padding: 0 24px;
+}
+
+.seccion-bio {
+    display: flex;
+    align-items: stretch;
+    gap: 34px;
+    background: linear-gradient(135deg, #101e3b 0%, #07090f 48%, #2e2404 100%);
+    border: 2px solid var(--amarillo-batman);
+    border-left: 8px solid var(--acero-batarang);
+    border-radius: 18px;
+    padding: 34px;
+    margin-bottom: 65px;
+    box-shadow:
+        0 18px 42px rgba(0, 0, 0, 0.92),
+        0 0 34px rgba(255, 229, 0, 0.26),
+        inset 0 0 30px rgba(255, 229, 0, 0.1);
+}
+
+.imagen-portada {
+    flex: 0 0 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imagen-portada img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 14px;
+    border: 3px solid var(--acero-batarang);
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.92),
+        0 0 28px rgba(255, 229, 0, 0.55);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.imagen-portada img:hover {
+    transform: scale(1.04) rotate(-1deg);
+    border-color: var(--amarillo-batman);
+    box-shadow:
+        0 14px 36px rgba(0, 0, 0, 0.95),
+        0 0 38px rgba(255, 229, 0, 0.85);
+}
+
+.texto-bio {
+    flex: 1;
+    background: linear-gradient(155deg, rgba(6, 8, 14, 0.95) 0%, rgba(36, 28, 4, 0.88) 100%);
+    border: 1.5px solid rgba(203, 213, 225, 0.35);
+    border-top: 4px solid var(--amarillo-batman);
+    border-radius: 14px;
+    padding: 32px 34px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow:
+        inset 0 0 24px rgba(0, 0, 0, 0.85),
+        0 8px 24px rgba(0, 0, 0, 0.8);
+}
+
+.texto-bio h1 {
+    font-size: 3.1rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--amarillo-batman);
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid var(--amarillo-batman);
+    text-shadow:
+        0 0 20px rgba(255, 229, 0, 0.8),
+        3px 3px 0px #000000;
+}
+
+.texto-bio p {
+    font-size: 1.14rem;
+    font-weight: 500;
+    line-height: 1.85;
+    letter-spacing: 0.25px;
+    color: #f8fafc;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
+}
+
+.seccion-comics {
+    margin-bottom: 65px;
+}
+
+.seccion-comics h2,
+.seccion-trailer h2 {
+    font-size: 2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--blanco);
+    margin-bottom: 32px;
+    padding: 8px 20px;
+    background: linear-gradient(90deg, rgba(255, 229, 0, 0.24) 0%, rgba(16, 24, 39, 0.9) 100%);
+    border-left: 6px solid var(--amarillo-batman);
+    border-bottom: 2px solid var(--acero-batarang);
+    border-radius: 0 10px 10px 0;
+    display: inline-block;
+    text-shadow: 0 0 16px rgba(255, 229, 0, 0.65);
+}
+
+.grilla-6-comics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.comic-card {
+    background: #0b0e17;
+    border: 2px solid rgba(255, 229, 0, 0.4);
+    border-top: 4px solid var(--acero-batarang);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.9);
+}
+
+.comic-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    border-color: var(--amarillo-batman);
+    border-top-color: var(--amarillo-batman);
+    box-shadow:
+        0 16px 34px rgba(255, 229, 0, 0.45),
+        0 0 22px rgba(255, 190, 11, 0.4);
+}
+
+.comic-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.comic-card h3 {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 14px;
+    font-size: 1.06rem;
+    font-weight: 800;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--blanco);
+    background: linear-gradient(90deg, #4d3a00 0%, #9e7700 50%, #4d3a00 100%);
+    border-top: 2px solid var(--acero-batarang);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.95);
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.comic-card:hover h3 {
+    background: linear-gradient(90deg, #ccb800 0%, #ffe500 50%, #ccb800 100%);
+    color: #040508;
+    text-shadow: none;
+}
+
+.seccion-trailer {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.espacio-video {
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+    background: linear-gradient(145deg, #11192b 0%, #05060a 50%, #261f04 100%);
+    border: 3px solid var(--amarillo-batman);
+    outline: 1px solid rgba(203, 213, 225, 0.45);
+    outline-offset: 4px;
+    border-radius: 16px;
+    padding: 14px;
+    box-shadow:
+        0 0 36px rgba(255, 229, 0, 0.38),
+        0 16px 38px rgba(0, 0, 0, 0.95);
+}
+
+.espacio-video video,
+.espacio-video iframe {
+    display: block;
+    max-width: 100%;
+    border: 2px solid var(--acero-batarang);
+    border-radius: 10px !important;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.95);
+}
+
+@media (max-width: 900px) {
+    .seccion-bio {
+        flex-direction: column;
+        text-align: center;
+        padding: 24px;
+    }
+
+    .imagen-portada {
+        flex: none;
+    }
+
+    .grilla-6-comics {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .menu-principal {
+        padding: 14px 20px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .texto-bio {
+        padding: 22px 18px;
+    }
+
+    .texto-bio h1 {
+        font-size: 2.3rem;
+    }
+
+    .grilla-6-comics {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comic net</title>
+
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../bootstrap-icons/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <header class="menu-principal">
+        <div class="logo fw-bolder">
+            <i class="bi bi-journal-richtext text-danger me-2"></i>Comic net
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html"><i class="bi bi-house-door-fill me-1"></i> Inicio</a></li>
+                <li><a href="#comics" data-ir-filtro="superheroes"><i class="bi bi-shield-fill-check me-1"></i>
+                        Superhéroes</a></li>
+                <li><a href="#comics" data-ir-filtro="antiheroes"><i class="bi bi-fire me-1"></i> Antihéroes</a></li>
+                <li><a href="#comics" data-ir-filtro="villanos"><i class="bi bi-lightning-charge-fill me-1"></i>
+                        Villanos</a></li>
+                <li>
+                    <a href="cuenta.html" class="btn-cuenta fw-bold">
+                        <i class="bi bi-person-circle fs-5"></i>
+                        <span>Mi cuenta</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="slider-container">
+            <button type="button" class="flecha-banner flecha-izq" id="btnPrev" aria-label="Anterior">
+                <i class="bi bi-chevron-left"></i>
+            </button>
+
+            <div class="slider-pista">
+                <img src="../banner/banner1.png" alt="Banner 1" class="slide activa">
+                <img src="../banner/banner2.png" alt="Banner 2" class="slide next">
+                <img src="../banner/banner3.jpg" alt="Banner 3" class="slide">
+                <img src="../banner/banner4.png" alt="Banner 4" class="slide">
+                <img src="../banner/banner5.png" alt="Banner 5" class="slide">
+                <img src="../banner/banner6.jpg" alt="Banner 6" class="slide">
+                <img src="../banner/banner7.png" alt="Banner 7" class="slide">
+                <img src="../banner/banner8.jpeg" alt="Banner 8" class="slide">
+                <img src="../banner/banner9.png" alt="Banner 9" class="slide prev">
+            </div>
+
+            <div class="texto-banner">
+                <span class="badge bg-danger text-uppercase fw-bold px-3 py-2 mb-2">
+                    <i class="bi bi-stars me-1"></i> Universo Multiversal
+                </span>
+                <h1 class="display-5 fw-bolder text-uppercase">Héroes y Vigilantes</h1>
+                <p class="lead text-light mb-0">Las mejores historias del multiverso en un solo lugar.</p>
+            </div>
+
+            <button type="button" class="flecha-banner flecha-der" id="btnNext" aria-label="Siguiente">
+                <i class="bi bi-chevron-right"></i>
+            </button>
+        </section>
+
+        <section id="comics" class="seccion-personajes">
+            <h1 class="titulo-seccion fw-bolder text-uppercase">
+                <i class="bi bi-collection-fill text-danger me-2"></i>Cómics
+            </h1>
+
+            <div class="barra-categorias" role="tablist" aria-label="Filtrar cómics por categoría">
+                <button type="button" class="tab-categoria activa" data-filtro="todos">
+                    <i class="bi bi-grid-fill"></i> Todos <span class="badge-total">18</span>
+                </button>
+                <button type="button" class="tab-categoria" data-filtro="superheroes">
+                    <i class="bi bi-shield-shaded"></i> Superhéroes <span class="badge-total">8</span>
+                </button>
+                <button type="button" class="tab-categoria" data-filtro="antiheroes">
+                    <i class="bi bi-fire"></i> Antihéroes <span class="badge-total">7</span>
+                </button>
+                <button type="button" class="tab-categoria" data-filtro="villanos">
+                    <i class="bi bi-lightning-charge-fill"></i> Villanos <span class="badge-total">3</span>
+                </button>
+            </div>
+
+            <div class="grilla-personajes">
+
+                <a href="spiderman.html" class="tarjeta especial-spidey" data-categoria="superheroes">
+                    <img src="../img/spiderman.png" alt="Spider-Man">
+                    <h2 class="fw-bolder text-uppercase">Spider-Man</h2>
+                    <p class="small lh-base">El héroe de Nueva York. Entre grandes poderes y enormes responsabilidades,
+                        Peter Parker demuestra que cualquiera puede ser un héroe.</p>
+                    <span class="small fw-semibold text-danger mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha y tráiler
+                    </span>
+                </a>
+
+                <a href="batman.html" class="tarjeta especial-batman" data-categoria="superheroes">
+                    <img src="../img/batman.png" alt="Batman">
+                    <h2 class="fw-bolder text-uppercase">Batman</h2>
+                    <p class="small lh-base">La oscuridad también protege. Sin superpoderes, Bruce Wayne convierte el
+                        miedo, la inteligencia y la estrategia en sus mejores armas.</p>
+                    <span class="small fw-semibold text-light mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha y tráiler
+                    </span>
+                </a>
+
+                <a href="nightwing.html" class="tarjeta especial-nightwing" data-categoria="superheroes">
+                    <img src="../img/nightwing.png" alt="Nightwing">
+                    <h2 class="fw-bolder text-uppercase">Nightwing</h2>
+                    <p class="small lh-base">El legado de un héroe. De compañero de Batman a protector de Blüdhaven,
+                        Dick Grayson demuestra que tiene luz propia.</p>
+                    <span class="small fw-semibold text-info mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha
+                    </span>
+                </a>
+
+                <a href="invencible.html" class="tarjeta especial-invencible" data-categoria="superheroes">
+                    <img src="../img/invencible.png" alt="Invincible">
+                    <h2 class="fw-bolder text-uppercase">Invincible</h2>
+                    <p class="small lh-base">Ser héroe no es nada fácil. Mark Grayson descubre que salvar el mundo puede
+                        costarle mucho más de lo que imaginaba.</p>
+                    <span class="small fw-semibold text-warning mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha y tráiler
+                    </span>
+                </a>
+
+                <a href="iron man.html" class="tarjeta especial-ironman" data-categoria="superheroes">
+                    <img src="../img/iron man.png" alt="Iron Man">
+                    <h2 class="fw-bolder text-uppercase">Iron Man</h2>
+                    <p class="small lh-base">Genio, millonario y filántropo. Con su armadura de alta tecnología, Tony
+                        Stark demuestra que el verdadero poder está en la mente.</p>
+                    <span class="small fw-semibold text-warning mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha y tráiler
+                    </span>
+                </a>
+
+                <a href="superman.html" class="tarjeta especial-superman" data-categoria="superheroes">
+                    <img src="../img/superman.png" alt="Superman">
+                    <h2 class="fw-bolder text-uppercase">Superman</h2>
+                    <p class="small lh-base">El símbolo de la esperanza. Desde Krypton hasta Metrópolis, Clark Kent usa
+                        su fuerza sobrehumana para proteger a la humanidad.</p>
+                    <span class="small fw-semibold text-primary mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha y tráiler
+                    </span>
+                </a>
+
+                <a href="wolverine.html" class="tarjeta especial-wolverine" data-categoria="superheroes">
+                    <img src="../img/wolverine.png" alt="Wolverine">
+                    <h2 class="fw-bolder text-uppercase">Wolverine</h2>
+                    <p class="small lh-base">Garras de adamantium y un pasado marcado por la batalla. Logan lucha con
+                        instinto salvaje para proteger a los suyos.</p>
+                    <span class="small fw-semibold text-warning mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha y tráiler
+                    </span>
+                </a>
+
+                <a href="thor.html" class="tarjeta especial-thor" data-categoria="superheroes">
+                    <img src="../img/thor.png" alt="Thor">
+                    <h2 class="fw-bolder text-uppercase">Thor</h2>
+                    <p class="small lh-base">El Dios del Trueno de Asgard. Empuñando el martillo Mjolnir, protege los
+                        Nueve Reinos con fuerza divina y honor guerrero.</p>
+                    <span class="small fw-semibold text-info mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha y tráiler
+                    </span>
+                </a>
+
+                <a href="moon.html" class="tarjeta especial-mk" data-categoria="antiheroes">
+                    <img src="../img/moon.jpg" alt="Moon Knight">
+                    <h2 class="fw-bolder text-uppercase">Moon Knight</h2>
+                    <p class="small lh-base">La justicia tiene muchas caras. Marc Spector combate el crimen bajo la
+                        voluntad de un dios egipcio. La noche es su territorio.</p>
+                    <span class="small fw-semibold text-light mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha y tráiler
+                    </span>
+                </a>
+
+                <a href="deadpool.html" class="tarjeta especial-deadpool" data-categoria="antiheroes">
+                    <img src="../img/deadpool.png" alt="Deadpool">
+                    <h2 class="fw-bolder text-uppercase">Deadpool</h2>
+                    <p class="small lh-base">El mercenario bocazas. Con factor curativo y cero filtros, Wade Wilson
+                        rompe las reglas y la cuarta pared en cada misión.</p>
+                    <span class="small fw-semibold text-danger mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha y tráiler
+                    </span>
+                </a>
+
+                <a href="spawn.html" class="tarjeta especial-spawn" data-categoria="antiheroes">
+                    <img src="../img/spawn.png" alt="Spawn">
+                    <h2 class="fw-bolder text-uppercase">Spawn</h2>
+                    <p class="small lh-base">Regresado del mismísimo infierno. Al Simmons usa sus poderes oscuros y
+                        cadenas vivientes para impartir su propia justicia en las sombras.</p>
+                    <span class="small fw-semibold text-success mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha
+                    </span>
+                </a>
+
+                <a href="red hood.html" class="tarjeta especial-redhood" data-categoria="antiheroes">
+                    <img src="../img/red hood.png" alt="Red Hood">
+                    <h2 class="fw-bolder text-uppercase">Red Hood</h2>
+                    <p class="small lh-base">De aprendiz caído a vigilante implacable. Jason Todd impone su propia ley
+                        en las calles más peligrosas de Gotham.</p>
+                    <span class="small fw-semibold text-danger mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha
+                    </span>
+                </a>
+
+                <a href="ghost rider.html" class="tarjeta especial-ghostrider" data-categoria="antiheroes">
+                    <img src="../img/ghost rider.png" alt="Ghost Rider">
+                    <h2 class="fw-bolder text-uppercase">Ghost Rider</h2>
+                    <p class="small lh-base">El Espíritu de la Venganza. Envuelto en fuego infernal sobre su moto,
+                        Johnny
+                        Blaze castiga a los culpables con su mirada penitente.</p>
+                    <span class="small fw-semibold text-warning mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha
+                    </span>
+                </a>
+
+                <a href="vigilante.html" class="tarjeta especial-vigilante" data-categoria="antiheroes">
+                    <img src="../img/vigilante.png" alt="Vigilante">
+                    <h2 class="fw-bolder text-uppercase">Vigilante</h2>
+                    <p class="small lh-base">Justicia sin remordimientos. Adrian Chase patrulla las calles con arsenal
+                        táctico y puntería letal bajo su propio código extremo.</p>
+                    <span class="small fw-semibold text-info mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha
+                    </span>
+                </a>
+
+                <a href="constantine.html" class="tarjeta especial-constantine" data-categoria="antiheroes">
+                    <img src="../img/constantine.png" alt="Constantine">
+                    <h2 class="fw-bolder text-uppercase">Constantine</h2>
+                    <p class="small lh-base">El detective de lo oculto. Entre demonios, maldiciones y magia oscura, John
+                        Constantine arriesga su propia alma para frenar el infierno.</p>
+                    <span class="small fw-semibold text-warning mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha
+                    </span>
+                </a>
+
+                <a href="venom.html" class="tarjeta especial-venom" data-categoria="villanos">
+                    <img src="../img/venom.jpg" alt="Venom">
+                    <h2 class="fw-bolder text-uppercase">Venom</h2>
+                    <p class="small lh-base">Dos mentes en un solo cuerpo. Eddie Brock y el simbionte alienígena desatan
+                        una fuerza letal contra quienes se cruzan en su camino.</p>
+                    <span class="small fw-semibold text-info mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha y tráiler
+                    </span>
+                </a>
+
+                <a href="joker.html" class="tarjeta especial-joker" data-categoria="villanos">
+                    <img src="../img/joker.png" alt="Joker">
+                    <h2 class="fw-bolder text-uppercase">Joker</h2>
+                    <p class="small lh-base">El príncipe payaso del crimen. Impredecible, caótico y brillante, convierte
+                        cada jugada en una pesadilla psicológica para Gotham.</p>
+                    <span class="small fw-semibold text-success mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha y tráiler
+                    </span>
+                </a>
+
+                <a href="carnage.html" class="tarjeta especial-carnage" data-categoria="villanos">
+                    <img src="../img/carnage.png" alt="Carnage">
+                    <h2 class="fw-bolder text-uppercase">Carnage</h2>
+                    <p class="small lh-base">Caos absoluto en estado puro. La unión entre Cletus Kasady y un simbionte
+                        carmesí desata una amenaza despiadada e imparable.</p>
+                    <span class="small fw-semibold text-danger mt-auto mb-3">
+                        <i class="bi bi-play-circle-fill me-1"></i> Ver ficha
+                    </span>
+                </a>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="footer-contenido">
+
+            <div class="footer-columna">
+                <h3 class="fs-5 fw-bold text-uppercase">
+                    <i class="bi bi-journal-richtext text-danger me-2"></i>Comic net
+                </h3>
+                <p class="small text-white-50 lh-base mb-2">Archivo digital dedicado a recopilar las mejores sagas,
+                    biografías, líneas temporales y avances audiovisuales de superhéroes, antihéroes y villanos del
+                    multiverso editorial.</p>
+                <p class="small text-white-50 lh-base mb-0">Todo el material catalogado en esta plataforma tiene fines
+                    informativos y de difusión cultural para lectores y fanáticos del noveno arte.</p>
+            </div>
+
+            <div class="footer-columna">
+                <h3 class="fs-5 fw-bold text-uppercase">
+                    <i class="bi bi-compass-fill text-danger me-2"></i>Explorar universo
+                </h3>
+                <ul class="small lh-lg">
+                    <li><a href="#comics" data-ir-filtro="superheroes"><i class="bi bi-shield-shaded me-1"></i> Catálogo
+                            de Superhéroes</a></li>
+                    <li><a href="#comics" data-ir-filtro="antiheroes"><i class="bi bi-fire me-1"></i> Archivo de
+                            Antihéroes</a></li>
+                    <li><a href="#comics" data-ir-filtro="villanos"><i class="bi bi-lightning-charge-fill me-1"></i>
+                            Registro de Villanos</a></li>
+                    <li><a href="cuenta.html"><i class="bi bi-person-badge-fill me-1"></i> Acceso a Mi cuenta</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-columna">
+                <h3 class="fs-5 fw-bold text-uppercase">
+                    <i class="bi bi-headset text-danger me-2"></i>Contacto y soporte
+                </h3>
+                <p class="small text-white-50 lh-base mb-2">¿Tienes problemas para visualizar los tráilers, reportar un
+                    enlace caído en alguna ficha de personaje o sugerir un nuevo cómic para el catálogo?</p>
+                <p class="small text-light fw-semibold mb-3"><i class="bi bi-envelope-fill text-danger me-1"></i>
+                    soporte@comicnet.pe</p>
+                <a href="ayuda.html" class="btn-ayuda fw-bold">
+                    <i class="bi bi-question-circle-fill"></i> Obtener ayuda
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-legal">
+            <p class="small text-white-50 fst-italic mb-0">Comic net © 2026 — Todos los derechos reservados. Los
+                personajes, logotipos, portadas y material audiovisual pertenecen a sus respectivas editoriales y
+                autores originales (Marvel Comics, DC Comics, Image Comics). Prohibida su reproducción comercial sin
+                autorización expresa. Este portal opera bajo estándares de archivo documental y consulta libre dentro de
+                la red
+                multiversal.</p>
+        </div>
+    </footer>
+
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../jss/script.js"></script>
+</body>
+
+</html>

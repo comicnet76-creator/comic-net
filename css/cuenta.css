@@ -1,0 +1,202 @@
+body {
+    background-color: #080a0f;
+    background-image:
+        radial-gradient(rgba(248, 250, 252, 0.05) 1.2px, transparent 1.2px),
+        radial-gradient(circle at 18% 22%, rgba(0, 102, 255, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 82% 28%, rgba(217, 4, 41, 0.16) 0%, transparent 45%),
+        linear-gradient(180deg, #0d121f 0%, #07090e 100%);
+    background-size: 18px 18px, 100% 100%, 100% 100%, 100% 100%;
+}
+
+.badge-comic {
+    background-color: rgba(217, 4, 41, 0.18);
+    color: var(--color-lunar);
+    border: 1px solid var(--color-rojo);
+    box-shadow: 3px 3px 0px #000000;
+    letter-spacing: 1px;
+}
+
+.titulo-cuenta {
+    letter-spacing: 2px;
+    text-shadow: 4px 4px 0px #000000;
+}
+
+.titulo-cuenta::after {
+    content: "";
+    display: block;
+    width: 110px;
+    height: 4px;
+    margin: 14px auto 0;
+    background: linear-gradient(90deg, var(--color-rojo) 0%, var(--color-lunar) 100%);
+    border-radius: 2px;
+}
+
+.card-info-multiverso,
+.card-formulario-cuenta,
+.card-perfil-activo {
+    background: linear-gradient(180deg, #131824 0%, #0b0e16 100%);
+    border: 2px solid #252e42;
+    border-top: 4px solid var(--color-rojo);
+    border-radius: 8px;
+    box-shadow: 7px 7px 0px #020305;
+}
+
+.card-perfil-activo {
+    border-color: var(--color-lunar);
+    border-top: 4px solid var(--color-rojo);
+    box-shadow: 8px 8px 0px var(--color-rojo), 0 0 32px rgba(217, 4, 41, 0.25);
+}
+
+.avatar-lector {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #1e293b 0%, #0d111a 100%);
+    border: 3px solid var(--color-lunar);
+    box-shadow: 4px 4px 0px var(--color-rojo);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dato-estadistica {
+    background-color: #090c14;
+    border: 2px solid #222a3d;
+    box-shadow: 4px 4px 0px #000000;
+}
+
+.icono-destacado {
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+    background-color: rgba(217, 4, 41, 0.14);
+    border: 2px solid var(--color-rojo);
+    box-shadow: 4px 4px 0px #000000;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pills-comic {
+    background-color: #080a10;
+    padding: 6px;
+    border-radius: 999px;
+    border: 2px solid #252e42;
+    box-shadow: 4px 4px 0px #020305;
+    gap: 6px;
+}
+
+.pills-comic .nav-link {
+    color: #94a3b8;
+    border-radius: 999px;
+    padding: 10px 16px;
+    font-size: 0.9rem;
+    letter-spacing: 0.6px;
+    transition: all 0.25s ease;
+}
+
+.pills-comic .nav-link:hover {
+    color: var(--color-lunar);
+    background-color: rgba(248, 250, 252, 0.06);
+}
+
+.pills-comic .nav-link.active {
+    background-color: var(--color-rojo);
+    color: var(--color-blanco);
+    box-shadow: 0 0 16px rgba(217, 4, 41, 0.5);
+}
+
+.form-label {
+    color: #cbd5e1;
+    letter-spacing: 0.6px;
+}
+
+.input-group-text {
+    background-color: #090c14;
+    border: 2px solid #252e42;
+    border-right: none;
+    color: var(--color-rojo);
+}
+
+.form-control,
+.form-select {
+    background-color: #0d111a;
+    border: 2px solid #252e42;
+    color: var(--color-lunar);
+    padding: 10px 14px;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.form-control::placeholder {
+    color: #64748b;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #111726;
+    border-color: var(--color-lunar);
+    color: var(--color-blanco);
+    box-shadow: 0 0 0 0.2rem rgba(217, 4, 41, 0.25);
+}
+
+.form-select option {
+    background-color: #0d111a;
+    color: var(--color-lunar);
+}
+
+.btn-ver-pass {
+    background-color: #0d111a;
+    border: 2px solid #252e42;
+    border-left: none;
+    color: #94a3b8;
+    transition: color 0.25s ease, background-color 0.25s ease;
+}
+
+.btn-ver-pass:hover {
+    background-color: #161d2e;
+    color: var(--color-lunar);
+}
+
+.form-check-input {
+    background-color: #0d111a;
+    border: 2px solid #252e42;
+    cursor: pointer;
+}
+
+.form-check-input:checked {
+    background-color: var(--color-rojo);
+    border-color: var(--color-rojo);
+}
+
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.2rem rgba(217, 4, 41, 0.25);
+}
+
+.btn-comic-principal {
+    background-color: var(--color-rojo);
+    color: var(--color-blanco);
+    border: 2px solid var(--color-lunar);
+    border-radius: 6px;
+    letter-spacing: 0.8px;
+    box-shadow: 4px 4px 0px #000000;
+    transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+}
+
+.btn-comic-principal:hover {
+    background-color: #b00321;
+    color: var(--color-blanco);
+    border-color: var(--color-lunar);
+    box-shadow: 5px 5px 0px var(--color-lunar);
+    transform: translate(-2px, -2px);
+}
+
+@media (max-width: 576px) {
+    .pills-comic {
+        border-radius: 12px;
+    }
+
+    .pills-comic .nav-link {
+        border-radius: 8px;
+        font-size: 0.82rem;
+    }
+}
