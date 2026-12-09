@@ -31,6 +31,12 @@
     font-family: 'Segoe UI', sans-serif;
 }
 
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
 body {
     background-color: var(--color-fondo);
     color: var(--color-texto);
@@ -668,6 +674,14 @@ nav a:hover {
 }
 
 @media (max-width: 900px) {
+    .menu-principal {
+        padding: 16px 24px;
+    }
+
+    nav ul {
+        gap: 16px;
+    }
+
     .slide.prev {
         transform: translateX(-220px) scale(0.78);
     }
@@ -677,14 +691,61 @@ nav a:hover {
     }
 }
 
+@media (max-width: 720px) {
+    .menu-principal {
+        flex-direction: column;
+        padding: 14px 16px;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 14px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .btn-cuenta {
+        padding: 6px 14px;
+        font-size: 13px;
+    }
+
+    .barra-categorias {
+        width: 92%;
+        max-width: 420px;
+        border-radius: 16px;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .tab-categoria {
+        flex: 1 1 calc(50% - 8px);
+        justify-content: center;
+        padding: 10px 10px;
+        font-size: 0.8rem;
+        border-radius: 10px;
+    }
+}
+
 @media (max-width: 560px) {
     .slider-container {
-        height: 440px;
+        height: 460px;
     }
 
     .slide {
-        width: 220px;
-        height: 320px;
+        width: 215px;
+        height: 310px;
+    }
+
+    .slide.activa {
+        transform: translateY(-28px) scale(1.04);
     }
 
     .slide.prev,
@@ -693,29 +754,60 @@ nav a:hover {
         pointer-events: none;
     }
 
+    .flecha-banner {
+        width: 40px;
+        height: 40px;
+        font-size: 1.1rem;
+    }
+
     .flecha-izq {
-        left: 12px;
+        left: 10px;
     }
 
     .flecha-der {
-        right: 12px;
+        right: 10px;
     }
 
     .texto-banner {
-        padding: 10px 18px;
-        width: 90%;
+        padding: 10px 16px;
+        width: 92%;
+        bottom: 14px;
     }
 
     .texto-banner h1 {
-        font-size: 1.3rem;
+        font-size: 1.25rem;
+    }
+
+    .texto-banner p {
+        font-size: 0.85rem;
+        line-height: 1.35;
+        color: #cbd5e1;
+    }
+
+    .seccion-personajes {
+        padding: 40px 0 60px;
+    }
+
+    .titulo-seccion {
+        font-size: 1.9rem;
+        margin-bottom: 24px;
     }
 
     .grilla-personajes {
         padding: 0 20px;
+        gap: 22px;
     }
 
     .tarjeta {
         flex: 1 1 100%;
-        max-width: 300px;
+        max-width: 310px;
+    }
+
+    .pie-pagina {
+        padding: 36px 22px 22px;
+    }
+
+    .footer-contenido {
+        gap: 24px;
     }
 }
